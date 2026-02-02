@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  font-family: 'Times New Roman', Times, serif;
+  background: rgb(239, 200, 238);
+  color: black;
+  font-size: large;
+}
+
+.navbar {
+  background: rgb(230, 148, 237);
+  color: black;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu a {
+  color: black;
+  text-decoration:underline;
+  margin-left: 30px;
+}
+
+.container {
+  text-align: center;
+  margin-top: 80px;
+}
+
+.container h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.input-bar {
+  background:rgb(157, 132, 255);
+  padding: 15px;
+  width: 60%;
+  margin: 0 auto 15px auto;
+  border-radius: 5px;
+}
+
+#textBox {
+  width: 95%;
+  height: 40px;
+  border: none;
+  outline: none;
+  padding: 5px;
+  font-size: 16px;
+  resize: none;
+}
+
+#counter {
+    padding: 12px;
+    width: 60%;
+    margin: 0 auto;
+    border-radius: 5px;
+}
+
+.outer-box {
+  background-color: rgb(195, 126, 255);
+  width: 100%;
+  margin: 90px auto;
+  padding: 1px;
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Experiment 1.2.2</title>
+    <link rel="stylesheet" href="style1.2.2.css">
+</head>
+<body>
+
+<div class="navbar">
+    <h1>Experiment 1.2.2</h1>
+    <div class="menu">
+        <a href="exp1.2.1.html">Experiment 1.2.1</a>
+        <a href="index.html">Home</a>
+        <a href="exp1.2.3.html">Experiment 1.2.3</a>
+    </div>
+</div>
+
+<div class="page-center">
+  <div class="card">
+      <h2>Product Filter</h2>
+
+      <div class="filter-row">
+        <label>Filter by:</label>
+        <select id="categoryFilter">
+            <option value="all">All Products</option>
+            <option value="electronics">Electronics</option>
+            <option value="clothing">Clothing</option>
+        </select>
+      </div>
+
+      <div class="products-grid">
+        <div class="product" data-category="electronics">
+          <h3>Wireless Headphones</h3>
+          <p>$129.99</p>
+          <span>[electronics]</span>
+        </div>
+
+        <div class="product" data-category="clothing">
+          <h3>Cotton T-Shirt</h3>
+          <p>$24.99</p>
+          <span>[clothing]</span>
+        </div>
+
+        <div class="product" data-category="electronics">
+          <h3>Bluetooth Microphone</h3>
+          <p>$89.99</p>
+          <span>[electronics]</span>
+        </div>
+
+        <div class="product" data-category="clothing">
+          <h3>Denim Jacket</h3>
+          <p>$59.99</p>
+          <span>[clothing]</span>
+        </div>
+      </div>
+  </div>
+</div>
+
+<script src="script1.2.2.js"></script>
+</body>
+</html>

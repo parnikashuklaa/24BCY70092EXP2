@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  font-family: 'Times New Roman', Times, serif;
+  font-display: block;
+  background: rgb(196, 128, 255);
+  color: rgb(15, 8, 8);
+  font-size: large;
+}
+
+.navbar {
+  background: rgb(196, 124, 255);
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu a {
+  color:black;
+  text-decoration-thickness: inherit;
+  margin-left: 40px;
+  text-align: center;
+}
+
+.home {
+  text-align:center;
+  margin-top: 100px;
+  font-size:x-large;
+}

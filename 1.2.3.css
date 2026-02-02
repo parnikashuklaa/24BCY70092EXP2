@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  font-family: 'Times New Roman', Times, serif;
+  background: rgb(207, 136, 255);
+  color: black;
+  font-size: large;
+}
+
+.title{
+    font-size: 36px;
+    block-size: 60px;
+    font-weight: 100;
+    padding-top: 20px;
+    font-weight: bolder;
+}
+
+.navbar {
+  background: rgb(193, 126, 252);
+  color: black;
+  padding: 20px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu a {
+  color: black;
+  text-decoration:underline;
+  font-size: large;
+  margin-left: 30px;
+}
+
+#canvasBox {
+  width: 600px;
+  height: 400px;
+  border: 2px solid #333;
+  margin: 50px auto;
+  position: relative;
+  background-color: white;
+  cursor: crosshair; 
+}
+
+.dot {
+  position: absolute;
+  width: 6px;      
+  height: 6px;
+  background: rgb(35, 32, 32);
+  border-radius: 50%;
+  pointer-events: none; 
+}
